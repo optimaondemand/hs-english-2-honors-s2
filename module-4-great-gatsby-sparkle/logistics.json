@@ -1,0 +1,243 @@
+{
+  "schema": "optima-build-logistics/1",
+  "course": {
+    "code": "1001350",
+    "title": "English 2 Honors",
+    "subject": "ela"
+  },
+  "grading": {
+    "points": 10
+  },
+  "pad": {
+    "paper": "lined",
+    "selector": ".sheet textarea"
+  },
+  "shared": "obl",
+  "lessons": [
+    {
+      "page": "w1-lesson1-nick-the-narrator.html",
+      "week": 1,
+      "lesson": 1,
+      "title": "Nick the Narrator · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w1-lesson2-east-egg-west-egg.html",
+      "week": 1,
+      "lesson": 2,
+      "title": "East Egg, West Egg · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w1-lesson3-writers-desk.html",
+      "week": 1,
+      "lesson": 3,
+      "title": "The Writer's Desk · English 2 Honors · The Great Gatsby",
+      "kind": "writers-desk"
+    },
+    {
+      "page": "w1-lesson4-what-nick-reserves.html",
+      "week": 1,
+      "lesson": 4,
+      "title": "What Nick Reserves · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w2-lesson1-the-valley-of-ashes.html",
+      "week": 2,
+      "lesson": 1,
+      "title": "The Valley of Ashes · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w2-lesson2-gatsbys-party.html",
+      "week": 2,
+      "lesson": 2,
+      "title": "Gatsby's Party · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w2-lesson3-writers-desk.html",
+      "week": 2,
+      "lesson": 3,
+      "title": "The Writer's Desk · English 2 Honors · The Great Gatsby",
+      "kind": "writers-desk"
+    },
+    {
+      "page": "w2-lesson4-three-accounts-one-subject.html",
+      "week": 2,
+      "lesson": 4,
+      "title": "Three Accounts, One Subject · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w3-lesson1-gatsby-tells-his-story.html",
+      "week": 3,
+      "lesson": 1,
+      "title": "Gatsby Tells His Story · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w3-lesson2-jordans-account.html",
+      "week": 3,
+      "lesson": 2,
+      "title": "Jordan’s Account · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w3-lesson3-writers-desk.html",
+      "week": 3,
+      "lesson": 3,
+      "title": "The Writer’s Desk · English 2 Honors · The Great Gatsby",
+      "kind": "writers-desk"
+    },
+    {
+      "page": "w3-lesson4-the-new-colossus.html",
+      "week": 3,
+      "lesson": 4,
+      "title": "The New Colossus · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w4-lesson1-the-reunion.html",
+      "week": 4,
+      "lesson": 1,
+      "title": "The Reunion · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w4-lesson2-james-gatz-of-north-dakota.html",
+      "week": 4,
+      "lesson": 2,
+      "title": "James Gatz of North Dakota · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w4-lesson3-usage-and-tone.html",
+      "week": 4,
+      "lesson": 3,
+      "title": "Usage and Tone · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w4-lesson4-the-pursuit-of-happiness.html",
+      "week": 4,
+      "lesson": 4,
+      "title": "The Pursuit of Happiness · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w5-lesson1-the-hottest-day.html",
+      "week": 5,
+      "lesson": 1,
+      "title": "The Hottest Day · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w5-lesson2-what-to-the-slave-is-the-fourth-of-july.html",
+      "week": 5,
+      "lesson": 2,
+      "title": "What to the Slave Is the Fourth of July? · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w5-lesson3-concession-and-rebuttal.html",
+      "week": 5,
+      "lesson": 3,
+      "title": "Concession and Rebuttal · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w5-lesson4-two-readings-of-all-men-are-created-equal.html",
+      "week": 5,
+      "lesson": 4,
+      "title": "Two Readings of All Men Are Created Equal · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w6-lesson1-the-death-of-gatsby.html",
+      "week": 6,
+      "lesson": 1,
+      "title": "The Death of Gatsby · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w6-lesson2-a-new-birth-of-freedom.html",
+      "week": 6,
+      "lesson": 2,
+      "title": "A New Birth of Freedom · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w6-lesson3-writers-desk.html",
+      "week": 6,
+      "lesson": 3,
+      "title": "The Writer's Desk · English 2 Honors · The Great Gatsby",
+      "kind": "writers-desk"
+    },
+    {
+      "page": "w6-lesson4-asking-a-question-research-can-answer.html",
+      "week": 6,
+      "lesson": 4,
+      "title": "Asking a Question Research Can Answer · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w7-lesson1-the-funeral-nobody-attended.html",
+      "week": 7,
+      "lesson": 1,
+      "title": "The Funeral Nobody Attended · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w7-lesson2-judging-a-source.html",
+      "week": 7,
+      "lesson": 2,
+      "title": "Judging a Source · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w7-lesson3-writers-desk.html",
+      "week": 7,
+      "lesson": 3,
+      "title": "The Writer's Desk · English 2 Honors · The Great Gatsby",
+      "kind": "writers-desk"
+    },
+    {
+      "page": "p1-the-newsroom.html",
+      "week": null,
+      "lesson": 1,
+      "title": "The Newsroom · English 2 Honors · The Great Gatsby",
+      "kind": "project"
+    },
+    {
+      "page": "w8-lesson1-boats-against-the-current.html",
+      "week": 8,
+      "lesson": 1,
+      "title": "Boats Against the Current · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "w8-lesson2-writers-desk.html",
+      "week": 8,
+      "lesson": 2,
+      "title": "The Writer's Desk · English 2 Honors · The Great Gatsby",
+      "kind": "writers-desk"
+    },
+    {
+      "page": "w9-lesson1-four-kings-four-communities.html",
+      "week": 9,
+      "lesson": 1,
+      "title": "Four Kings, Four Communities · English 2 Honors · The Great Gatsby",
+      "kind": "lesson"
+    },
+    {
+      "page": "p2-the-premiere.html",
+      "week": null,
+      "lesson": 2,
+      "title": "The Premiere · English 2 Honors · The Great Gatsby",
+      "kind": "project"
+    }
+  ],
+  "immersive": []
+}
